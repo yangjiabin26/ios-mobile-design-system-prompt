@@ -1,0 +1,15 @@
+# Normalize line endings to LF across platforms
+* text=auto eol=lf
+
+*.md   text
+*.txt  text
+*.json text
+*.yml  text
+*.yaml text
+
+# Treat these as binary (no diff/eol munging)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
